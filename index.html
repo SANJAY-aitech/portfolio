@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sanjay Portfolio</title>
+<link href="style.css" rel="stylesheet"/></head>
+<body>
+<!-- Loading Screen -->
+<div class="loading-screen" id="loadingScreen">
+<div class="loading-text">Initializing the Portfolio...</div>
+</div>
+<!-- Particles Background -->
+<div id="particles-js"></div>
+<!-- Navigation -->
+<nav class="navbar">
+<div class="nav-container">
+<div class="logo">ST</div>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#profiles">Profiles</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="menu-toggle" onclick="toggleMobileMenu()">☰</div></div>
+</nav>
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Hey, I'm Sanjay</h1>
+<p>AI &amp; Data Science Enthusiast | Building the Future with Intelligence</p>
+<div class="cta-buttons">
+<a class="btn btn-primary" href="#projects">View Projects</a>
+<a class="btn btn-secondary" href="#" onclick="downloadResume(); return false;">Download Resume</a>
+<a class="btn btn-secondary" href="#" onclick="toggleChatbot(); return false;">Meet My AI Bot</a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="section" id="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<div class="about-content">
+<div class="about-image">
+<img alt="Profile Picture" src="data/portfolio.png"/>
+</div>
+<div class="about-text">
+    <p>
+        I am a dedicated undergraduate student specializing in Artificial Intelligence and Data Science, with a strong interest in building intelligent systems that address real-world challenges. 
+    <br/>
+    <p>
+        I am particularly passionate about the ethical application of AI and its potential to positively impact lives. Whether working on academic projects or research internships, I aim to bridge the gap between cutting-edge technology and human-centered design, continuously learning and contributing to the future of responsible AI.
+    </p>
+    
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="section" id="projects">
+<div class="container">
+<h2 class="section-title">Featured Projects</h2>
+<div class="projects-grid">
+<div class="project-card" onclick="openProjectModal('mindmate')">
+<h3>🧠 MindMate AI</h3>
+<p>An intelligent personal assistant powered by Olama LLM,RAG,Vector DB capable of understanding context and providing personalized responses.</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">Langchain</span>
+<span class="tech-tag">HTML/CSS/JS</span>
+<span class="tech-tag">Flask</span>
+<span class="tech-tag">Olama</span>
+<span class="tech-tag">RAG</span>
+<span class="tech-tag">Vector DB/Pinecone</span>
+</div>
+</div>
+<div class="project-card" onclick="openProjectModal('sepsis')">
+<h3>🏥 Sepsis Prediction System</h3>
+<p>A machine learning model that predicts sepsis onset in patients using vital signs and lab results, potentially saving lives through early detection.</p>
+<div class="tech-stack">
+<span class="tech-tag">Python</span>
+<span class="tech-tag">Scikit-learn</span>
+<span class="tech-tag">Pandas</span>
+<span class="tech-tag">React</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="section" id="skills">
+<div class="container">
+<h2 class="section-title">Skills</h2>
+<div class="skills-grid">
+
+    <div class="skill-category">
+        <h3>Programming & Development</h3>
+        <div class="skill-item">
+            <span>Python</span>
+            <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+        </div>
+        <div class="skill-item">
+            <span>SQL</span>
+            <div class="skill-bar"><div class="skill-progress" data-width="30%"></div></div>
+        </div>
+    
+        <div class="skill-item">
+            <span>Java</span>
+            <div class="skill-bar"><div class="skill-progress" data-width="30%"></div></div>
+        </div>
+    </div>
+
+    <!-- <div class="skill-category">
+        <h3>Frameworks & Tools</h3>
+        <div class="skill-item">
+            <span>LangChain</span>
+            <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+        </div>
+    </div> -->
+
+    
+</div>
+</div>
+</section>
+<!-- Coding Profiles Section -->
+<section class="section" id="profiles">
+<div class="container">
+<h2 class="section-title">Coding Profiles</h2>
+<div class="profiles-grid">
+<div class="profile-card" onclick="window.open('https://leetcode.com/sanjay', '_blank')">
+<div class="profile-icon">🟨</div>
+<h3>LeetCode</h3>
+<p>Problem Solving</p>
+</div>
+<div class="profile-card" onclick="window.open('https://www.hackerrank.com/profile/sanjayyt944', '_blank')">
+<div class="profile-icon">🟩</div>
+<h3>HackerRank</h3>
+<p>Algorithmic Challenges</p>
+</div>
+<div class="profile-card" onclick="window.open('https://github.com/SANJAY-aitech', '_blank')">
+<div class="profile-icon">🐙</div>
+<h3>GitHub</h3>
+<p>Open Source</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="section" id="contact">
+<div class="container">
+<h2 class="section-title">Get In Touch</h2>
+<div class="contact-form">
+<form id="contactForm">
+<div class="form-group">
+<label for="name">Name</label>
+<input id="name" name="name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="email">Email</label>
+<input id="email" name="email" required="" type="email"/>
+</div>
+<div class="form-group">
+<label for="message">Message</label>
+<textarea id="message" name="message" required="" rows="5"></textarea>
+</div>
+<button class="btn btn-primary" style="width: 100%;" type="submit">Send Message</button>
+</form>
+</div>
+<div class="social-links">
+<a class="social-link" href="https://github.com/SANJAY-aitech" target="_blank" title="GitHub">🐙</a>
+<a class="social-link" href="https://linkedin.com/in/sanjayt-2006" target="_blank" title="LinkedIn">🔗</a>
+<a class="social-link" href="mailto:sanjay06.ai@gmail.com" title="Mail">✉️</a>
+
+</div>
+</div>
+</section>
+<!-- Chatbot -->
+<div class="chatbot-container">
+<button class="chatbot-toggle" onclick="toggleChatbot()">🤖</button>
+<div class="chatbot-window" id="chatbotWindow">
+<div class="chatbot-header">
+<h3>AI Assistant</h3>
+<p>Ask me about Sanjay's work!</p>
+</div>
+<div class="chatbot-messages" id="chatbotMessages">
+<div class="message bot">
+                    Hi! I'm Sanjay's AI assistant. You can ask me about his projects, skills, or experience. Try asking:
+                    <br/><br/>
+                    • Tell me about his project<br/>
+                    • What are his technical skills?<br/>
+                    • How can I contact him?
+                </div>
+</div>
+<div class="chatbot-input">
+<input id="chatInput" onkeypress="handleChatInput(event)" placeholder="Ask me anything..." type="text"/>
+</div>
+</div>
+</div>
+<script src="libs/gsap.min.js"></script>
+<script src="libs/ScrollTrigger.min.js"></script>
+<script src="libs/particles.min.js"></script>
+<script src="app.js"></script></body>
+</html>
